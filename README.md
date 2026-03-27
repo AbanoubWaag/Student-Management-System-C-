@@ -44,12 +44,12 @@ The system provides a **menu-driven interface** that allows users to perform var
 
 ##  Technical Details
 
-### ✔ STL Containers Used
+###  STL Containers Used
 
 * `vector` → to store students
 * `set` → to store unique courses
 
-### ✔ STL Algorithms Used
+### STL Algorithms Used
 
 * `find_if()` → to search for students
 * `sort()` → to sort students by GPA
